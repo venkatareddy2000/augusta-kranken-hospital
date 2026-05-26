@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Appointment Confirmation</title>
+</head>
+<body>
+
+	<h2>Appointment Confirmed</h2>
+
+	<p>
+		Dear <span th:text="${patientName}">Patient</span>,
+	</p>
+
+	<p>Your appointment has been successfully scheduled.</p>
+
+	<p>
+		<b>Appointment Details:</b>
+	</p>
+
+	<ul>
+		<li>Doctor: <span th:text="${doctorName}"></span></li>
+		<li>Date: <span th:text="${appointmentDate}"></span></li>
+		<li>Time: <span th:text="${appointmentTime}"></span></li>
+		<li>Status: <span th:text="${status}"></span></li>
+	</ul>
+
+	<p>Please arrive 10 minutes before the scheduled time.</p>
+
+	<p>
+		Regards,<br> Augusta Hospital
+	</p>
+
+</body>
+</html>

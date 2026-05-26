@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Leave Approved</title>
+</head>
+<body>
+
+	<h2>Leave Request Approved</h2>
+
+	<p>
+		Dear <span th:text="${staffName}">Employee</span>,
+	</p>
+
+	<p>
+		Your leave request has been <b style="color: green;">approved</b>.
+	</p>
+
+	<p>
+		<b>Leave Details:</b>
+	</p>
+
+	<ul>
+		<li>Staff ID: <span th:text="${staffId}"></span></li>
+		<li>Start Date: <span th:text="${leaveStartDate}"></span></li>
+		<li>End Date: <span th:text="${leaveEndDate}"></span></li>
+		<li>Leave Type: <span th:text="${leaveType}"></span></li>
+	</ul>
+
+	<p>Enjoy your time off.</p>
+
+	<p>
+		Regards,<br> HR Team<br> Augusta Hospital
+	</p>
+
+</body>
+</html>
